@@ -187,6 +187,10 @@ ul li.k .kt::before{content:"・"}
 .vbody .golink{display:inline-block;border:1.5px solid var(--red);color:var(--red);padding:6px 14px;text-decoration:none;font-weight:700;width:max-content}
 .vbody .golink:hover{background:var(--red-soft)}
 .vbody p{margin:0;white-space:pre-line;font-size:15px}
+.vbody .vnote{font-size:15px;display:flex;flex-direction:column;gap:2px}
+.vbody .vnote .nl{min-height:1.2em}
+.vbody .vnote .nl.k{display:flex;align-items:center;gap:10px;padding:2px 0}
+.vbody .vnote .nl.k .kt{flex:1;min-width:0}
 .vids .row{display:flex;gap:14px;font-size:14px}
 .vids .row a{color:var(--red)}
 .vids .row button,.vtools button,.vform button{font:inherit;font-size:14px;border:0;background:none;color:var(--sub);text-decoration:underline;cursor:pointer;padding:0}
@@ -571,6 +575,7 @@ dialog img{max-height:92vh;max-width:96vw;cursor:zoom-out;border:1px solid var(-
       f.innerHTML=spec==='ball'?ball():remote(spec);
       const lab=spec==='ball'?'S3 球機的開機鍵':'遙控器示意圖：'+spec.replace(/LS/g,'左搖桿').replace(/RS/g,'右搖桿').replace(/(\d+)-/g,'放開$1').replace(/:rd/g,'右下').replace(/:down/g,'拉到底').replace(/:spin/g,'轉圈');
       f.querySelector('svg').setAttribute('aria-label',lab);return f}
+    window.s3KeyFig=fig;
     document.querySelectorAll('li[data-keys]').forEach(li=>{
       const t=document.createElement('span');t.className='kt';while(li.firstChild)t.append(li.firstChild);
       li.classList.add('k');li.append(t,fig(li.dataset.keys))});
@@ -604,9 +609,9 @@ dialog img{max-height:92vh;max-width:96vw;cursor:zoom-out;border:1px solid var(-
     {id:'v2',title:'非定高｜一定要 0 位才能起槳',note:'',url:'https://youtube.com/shorts/Rmm-tdEUA5I',order:2},
     {id:'v3',title:'定高｜連線要推到中間，不能 0 位',note:'',url:'https://youtube.com/shorts/qqNAnIHccUY',order:3},
     {id:'v4',title:'基本操作與介紹',url:'https://youtu.be/ll0ntpvUPG4',order:4,
-     note:'開機、開槳、速度檔、反烏龜、撞擊後恢復、換隊伍燈。\n\n① 開機：按 S3 機頭的開機鍵。前面是環燈，後面是尾燈。\n② 定高開槳：機身裡面的燈恆亮，按一下開槳鍵，槳就會轉。\n③ 無定高開槳：裡面的燈會閃。新版 S3 不能直接開槳，要先把油門（左搖桿）拉到底，再按開槳鍵，S3 會慢慢升起來。降回地面後再按一次就關槳。\n④ 速度檔：右邊撥桿，嗶一聲、兩聲、三聲＝一、二、三檔。\n⑤ 側躺或倒著也能按開槳，有時推一下就翻正了。\n⑥ 反烏龜：一定要看到燈圈跑馬燈繞完一整圈才用。按另一側肩鍵（烏龜翻鍵）兩下，4 顆馬達兩顆兩顆輪流轉，讓 S3 翻出來。\n⑦ 撞擊後外圈和裡面的燈一起快閃：油門拉到底，等裡面的燈恢復、外圈不再快閃，再按開槳。\n⑧ 換燈：燈光鍵換尾燈顏色；要換前面環燈的紅隊／藍隊，先把油門拉到底，再按燈光鍵。'},
+     note:'開機、開槳、速度檔、反烏龜、撞擊後恢復、換隊伍燈。\n\n① 開機：按 S3 機頭的開機鍵。前面是環燈，後面是尾燈。 {k:ball}\n② 定高開槳：機身裡面的燈恆亮，按一下開槳鍵，槳就會轉。 {k:1}\n③ 無定高開槳：裡面的燈會閃。新版 S3 不能直接開槳，要先把油門（左搖桿）拉到底，再按開槳鍵，S3 會慢慢升起來。降回地面後再按一次就關槳。 {k:LS:down,1}\n④ 速度檔：右邊撥桿，嗶一聲、兩聲、三聲＝一、二、三檔。 {k:3}\n⑤ 側躺或倒著也能按開槳，有時推一下就翻正了。\n⑥ 反烏龜：一定要看到燈圈跑馬燈繞完一整圈才用。按另一側肩鍵（烏龜翻鍵）兩下，4 顆馬達兩顆兩顆輪流轉，讓 S3 翻出來。 {k:4}\n⑦ 撞擊後外圈和裡面的燈一起快閃：油門拉到底，等裡面的燈恢復、外圈不再快閃，再按開槳。 {k:LS:down,1}\n⑧ 換燈：燈光鍵換尾燈顏色；要換前面環燈的紅隊／藍隊，先把油門拉到底，再按燈光鍵。 {k:LS:down,7}'},
     {id:'v5',title:'遙控器重新配對',url:'https://youtu.be/kXf7zbRvbZY',order:5,
-     note:'S3 先進入快閃，遙控器再照順序按、放。\n\n① S3 開機，平放在桌上保持靜止。\n② 快速連按 S3 前端的開機鍵，燈號全部快速閃爍。\n③ 遙控器先按住底部的圓鍵（對碼鍵 8）不放。\n④ 再按住遙控器開機鍵。\n⑤ 先放開開機鍵。\n⑥ 再放開圓鍵，聽到「嗶嗶」就配對好了，可以開槳測試。'},
+     note:'S3 先進入快閃，遙控器再照順序按、放。\n\n① S3 開機，平放在桌上保持靜止。\n② 快速連按 S3 前端的開機鍵，燈號全部快速閃爍。 {k:ball}\n③ 遙控器先按住底部的圓鍵（對碼鍵 8）不放。 {k:8}\n④ 再按住遙控器開機鍵。 {k:8,10}\n⑤ 先放開開機鍵。 {k:8,10-}\n⑥ 再放開圓鍵，聽到「嗶嗶」就配對好了，可以開槳測試。 {k:8-,10-}'},
     {id:'v6',title:'XT30 電池安裝小技巧',url:'https://youtu.be/g0gidknR2DA',order:6,
      note:'裝電池時把白色平衡頭的線纏好，免得打到槳。\n\n① S3 用 XT30 接頭供電；白色平衡頭是給只能用平衡頭供電的其他球機用的。\n② 平衡頭的線比較長，留著可能飛上去打到槳葉。\n③ 把線纏一下、穿過機架固定，飛行或撞擊時線頭就不會跑出來。\n不只 S3，裝這種電池都適用。'},
     {id:'v7',title:'XT30 接頭調整小技巧',url:'https://youtu.be/JTXZSR-NSQk',order:7,
@@ -664,7 +669,7 @@ dialog img{max-height:92vh;max-width:96vw;cursor:zoom-out;border:1px solid var(-
         const th=(id&&embedOK)?el('span',{className:'thumb'}):el('a',{className:'thumb',href:href||'#',target:'_blank',rel:'noopener'});
         th.setAttribute('aria-label','播放：'+(v.title||'影片'));th.innerHTML=thumbSVG(v.title||'')+'<span class="badge"></span>';
         const txt=el('span',{className:'vt'},[el('h4',{textContent:v.title||'未命名影片'})]);
-        if(v.note)txt.append(el('small',{textContent:v.note.split('\n')[0]}));
+        if(v.note)txt.append(el('small',{textContent:v.note.split('\n')[0].replace(/\s*\{k:[^}]*\}\s*$/,'')}));
         sum.append(th,txt,el('span',{className:'chev'}));
         const body=el('div',{className:'vbody'});
         const ph=el('div',{className:'ph'});body.append(ph);
@@ -675,7 +680,13 @@ dialog img{max-height:92vh;max-width:96vw;cursor:zoom-out;border:1px solid var(-
           else{ph.append(el('a',{className:'golink',href:href||'#',target:'_blank',rel:'noopener',textContent:'▶ 到 YouTube 播放這支影片'}))}};
         d.addEventListener('toggle',()=>{if(d.open){openSet.add(v.id);fill()}else{openSet.delete(v.id);ph.textContent=''}});
         if(d.open)fill();
-        if(v.note)body.append(el('p',{textContent:v.note}));
+        if(v.note){ // 每行結尾可加 {k:8,10} 顯示按鍵示意圖（寫法同 data-keys）
+          const box=el('div',{className:'vnote'});
+          v.note.split('\n').forEach(line=>{
+            const m=line.match(/^(.*?)\s*\{k:([^}]+)\}\s*$/);
+            if(m&&window.s3KeyFig){const r=el('div',{className:'nl k'},[el('span',{className:'kt',textContent:m[1]})]);r.append(window.s3KeyFig(m[2].trim()));box.append(r)}
+            else box.append(el('div',{className:'nl',textContent:line}))});
+          body.append(box)}
         const row=el('div',{className:'row'},[el('a',{href:href||'#',target:'_blank',rel:'noopener',textContent:'在 YouTube 開啟'})]);
         if(canWrite){const b=el('button',{textContent:editing===v.id?'收起編輯':'編輯'});b.onclick=()=>{editing=editing===v.id?null:v.id;render()};row.append(b)}
         body.append(row);d.append(sum,body);li.append(d);
