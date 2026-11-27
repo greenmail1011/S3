@@ -159,6 +159,7 @@ video{width:100%;max-height:72vh;background:#000}
 .vbody{padding:0 0 16px 110px;display:flex;flex-direction:column;gap:10px}
 .vbody .yt{position:relative;width:100%;max-width:300px;aspect-ratio:9/16;background:#1b1b1b;border:1px solid var(--ink)}
 .vbody .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vbody .yt.wide{aspect-ratio:16/9;max-width:560px}
 .vbody .golink{display:inline-block;border:1.5px solid var(--red);color:var(--red);padding:6px 14px;text-decoration:none;font-weight:700;width:max-content}
 .vbody .golink:hover{background:var(--red-soft)}
 .vbody p{margin:0;white-space:pre-line;font-size:15px}
@@ -193,7 +194,7 @@ dialog img{max-height:92vh;max-width:96vw;cursor:zoom-out;border:1px solid var(-
     <input id="q" type="search" placeholder="輸入功能或燈號，例如：對碼" autocomplete="off">
     <button id="clear" hidden>清除</button>
   </div>
-  <div class="words" id="words">常查：<button>反烏龜</button><button>左搖桿到底</button><button>對碼</button><button>校正</button><button>定高</button><button>Mode</button><button>微調</button><button>燈光</button><button>TX16S</button><button>ELRS</button><button>影片</button></div>
+  <div class="words" id="words">常查：<button>反烏龜</button><button>左搖桿到底</button><button>對碼</button><button>校正</button><button>定高</button><button>Mode</button><button>微調</button><button>燈光</button><button>TX16S</button><button>ELRS</button><button>電池</button><button>影片</button></div>
 </div>
 
 <div class="page">
@@ -201,7 +202,7 @@ dialog img{max-height:92vh;max-width:96vw;cursor:zoom-out;border:1px solid var(-
   <h1>S3</h1>
   <p class="sub">足球無人機操作手冊</p>
   <div class="bars"><i></i><i></i><i></i></div>
-  <p>內容取自 S3 原廠遙控器說明書與小宇宙操作說明，2026 年 10 月 3 日整理。</p>
+  <p>內容取自 S3 原廠遙控器說明書與小宇宙操作說明，2026 年 10 月 3 日整理；11 月 27 日補上小宇宙機器人 4 支教學影片的文字說明。</p>
   <ol class="index">
     <li><a href="#s1"><span>1</span>示範影片</a></li>
     <li><a href="#s2"><span>2</span>燈號</a></li>
@@ -211,6 +212,7 @@ dialog img{max-height:92vh;max-width:96vw;cursor:zoom-out;border:1px solid var(-
     <li><a href="#s6"><span>6</span>翻機處理</a></li>
     <li><a href="#s7"><span>7</span>ELRS 與 TX16S</a></li>
     <li><a href="#s8"><span>8</span>練習項目</a></li>
+    <li><a href="#s9"><span>9</span>電池與 XT30 接頭</a></li>
   </ol>
 </header>
 <p id="none">沒有找到。換個說法試試，例如「烏龜」「搖桿」「燈」。</p>
@@ -274,6 +276,16 @@ dialog img{max-height:92vh;max-width:96vw;cursor:zoom-out;border:1px solid var(-
       <li>燈不閃了就是對好了，可以按燈光鍵確認。</li>
     </ol>
     <p>對過一次之後，下次開機會自己連上，不用再對。</p></div>
+  <div class="u"><h3>重新配對（影片示範的順序）</h3>
+    <ol class="seq">
+      <li>S3 接電開機，平放在桌上，保持靜止不要動。</li>
+      <li>快速連按 S3 前端的開機鍵，燈號全部快速閃爍。</li>
+      <li>遙控器：先按住底部的圓鍵（對碼鍵 <span class="num">8</span>）不放。</li>
+      <li>再按住遙控器的開機鍵。</li>
+      <li>先放開開機鍵，再放開圓鍵。</li>
+      <li>聽到「嗶嗶」，就配對好了，可以開槳試一下。</li>
+    </ol>
+    <p class="note">重點是放開的順序：開機鍵先放，圓鍵後放。</p></div>
   <div class="u"><h3>搖桿校正</h3>
     <ol class="seq">
       <li>按住燈光鍵 <span class="num">7</span>，打開遙控器，白燈快閃。</li>
@@ -306,6 +318,12 @@ dialog img{max-height:92vh;max-width:96vw;cursor:zoom-out;border:1px solid var(-
   <div class="u"><h3>燈光</h3>
     <ul><li>按燈光鍵：尾燈換顏色，共 7 種。</li>
     <li>左搖桿拉到最下再按燈光鍵：Team 燈在紅、藍、關之間切換。</li></ul></div>
+  <div class="u"><h3>速度檔</h3>
+    <p>右邊撥桿 <span class="num">3</span> 切換速度：遙控器嗶一聲是一檔、兩聲是二檔、三聲是三檔。</p></div>
+  <div class="u"><h3>開槳：定高和無定高不一樣</h3>
+    <ul><li>定高：機身裡面的燈恆亮。按一下開槳鍵，槳就轉起來。</li>
+    <li>無定高：機身裡面的燈會閃。新版 S3 不能直接開槳，要跟無刷機一樣，先把油門（左搖桿）拉到底，再按開槳鍵，S3 才會慢慢升起來。</li>
+    <li>降回地面後，再按一次開槳鍵就能關槳。</li></ul></div>
   <div class="u"><h3>微調</h3>
     <p>起飛後如果會飄，用十字鍵 <span class="num">9</span> 修正。遙控器 1 是按住對碼鍵再推右搖桿。</p></div>
   <div class="pics">
@@ -328,6 +346,10 @@ dialog img{max-height:92vh;max-width:96vw;cursor:zoom-out;border:1px solid var(-
     <p>倒的角度不同，能翻回來的組合就不同。第一次沒翻過來很正常，繼續換下一組。</p></div>
   <div class="u"><h3>沒有跑馬燈的時候</h3>
     <p>直接開槳，靠馬達推力加上搖桿方向，讓 S3 自己翻出來。</p></div>
+  <div class="u"><h3>撞擊後外圈、裡面的燈一起快閃</h3>
+    <p>無定高模式下撞到或翻倒，常會變成整顆燈快閃、開不了槳。處理方法：</p>
+    <ol class="seq"><li>油門（左搖桿）一定要拉到底</li><li>等機身裡面的燈恢復原狀、外圈燈條不再快閃</li><li>再按開槳，就能繼續飛</li></ol>
+    <p class="note">反烏龜只在看到燈圈跑馬燈、繞完一整圈時才用；整顆燈快閃是另一種狀況，先拉油門到底。</p></div>
   <div class="u"><h3>無定高模式：左搖桿拉到底再開槳</h3>
     <ol class="seq"><li>左搖桿拉到最底</li><li>開槳</li><li>開始飛</li></ol>
     <p>這樣做是為了安全：S3 走 ELRS，跟一般無刷 FPV 機一樣，摔了、撞了或重開時要先把左搖桿拉到底，馬達才不會一開就衝。</p></div>
@@ -367,12 +389,39 @@ dialog img{max-height:92vh;max-width:96vw;cursor:zoom-out;border:1px solid var(-
     <label><input type="checkbox"><span>無定高模式記得左搖桿拉到底再開槳</span></label>
     <label><input type="checkbox"><span>會用開槳加搖桿把 S3 翻出來</span></label>
     <label><input type="checkbox"><span>看過示範影片</span></label>
+    <label><input type="checkbox"><span>會重新配對遙控器</span></label>
+    <label><input type="checkbox"><span>電池平衡頭的線會自己纏好</span></label>
+    <label><input type="checkbox"><span>會用鑷子調 XT30 接頭鬆緊</span></label>
   </div>
 </section>
 
 
 
-<footer>S3 足球無人機操作手冊・整理自原廠說明書與小宇宙操作說明</footer>
+<section id="s9" class="s">
+  <h2><b>9</b>電池與 XT30 接頭</h2><div class="bars"><i></i><i></i><i></i></div>
+  <div class="u"><h3>裝電池：把平衡頭的線纏好</h3>
+    <p>S3 用 XT30 接頭供電。電池另外有一條白色平衡頭，是給只能用平衡頭供電的其他球機用的，S3 用不到。這條線比較長，不處理的話，飛起來可能打到槳葉。</p>
+    <ol class="seq">
+      <li>XT30 接頭接好。</li>
+      <li>把白色平衡頭的線繞一繞、纏起來。</li>
+      <li>穿過機架固定好，確認線頭不會晃出來。</li>
+    </ol>
+    <p class="note">這樣飛行或撞擊的時候，線頭就不會跑出來。同類型的電池都可以這樣裝。</p></div>
+  <div class="u"><h3>XT30 插頭太緊或太鬆</h3>
+    <p>S3 和電池兩邊的接頭都有公差，鬆緊度不一定剛好。準備一支鑷子，前端越尖越好調。</p>
+    <div class="tbl"><table class="t">
+      <tr><th>狀況</th><th>怎麼調</th></tr>
+      <tr><td>太緊，插拔很吃力</td><td>用鑷子夾住公頭的銅柱，稍微施力夾緊，讓銅柱細一點。</td></tr>
+      <tr><td>太鬆，容易脫落</td><td>用鑷子尖端往銅柱中間的開縫戳一下，把它撐開一點。</td></tr>
+    </table></div>
+    <ol class="seq">
+      <li>調一點就插拔測試一次，直到鬆緊剛好。</li>
+      <li>插拔時捏住接頭本體，不要拉電線。</li>
+    </ol>
+    <p class="note">所有 XT30 接頭都能用這個方法。調整前先把電池拔掉。</p></div>
+</section>
+
+<footer>S3 足球無人機操作手冊・整理自原廠說明書、小宇宙操作說明與 kodorobot 宇宙機器人 YouTube 教學影片</footer>
 </div>
 
 <dialog id="lb"><img id="lbimg" alt=""></dialog>
@@ -383,7 +432,7 @@ dialog img{max-height:92vh;max-width:96vw;cursor:zoom-out;border:1px solid var(-
   const q=document.getElementById('q'),clr=document.getElementById('clear'),none=document.getElementById('none'),page=document.querySelector('.page');
   const sections=[...document.querySelectorAll('section.s')];
   const extra=[...document.querySelectorAll('.cover .index,.cover .motto')];
-  const syn={'反烏龜':['反烏龜','烏龜翻','烏龜','反龜','跑馬燈','翻機','翻過來','翻出來'],'左搖桿到底':['左搖桿','拉到底','拉到最底','拉到最下','油門'],'對碼':['對碼','對頻','連上'],'定高':['定高','非定高','無定高'],'影片':['影片'],'燈光':['燈光','尾燈','Team 燈'],'校正':['校正','校好']};
+  const syn={'反烏龜':['反烏龜','烏龜翻','烏龜','反龜','跑馬燈','翻機','翻過來','翻出來'],'左搖桿到底':['左搖桿','拉到底','拉到最底','拉到最下','油門'],'對碼':['對碼','對頻','配對','連上'],'定高':['定高','非定高','無定高'],'影片':['影片'],'電池':['電池','XT30','接頭','平衡頭','插頭','鑷子'],'燈光':['燈光','尾燈','Team 燈'],'校正':['校正','校好']};
   const esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
   function unmark(){page.querySelectorAll('mark').forEach(m=>m.replaceWith(m.textContent));page.normalize()}
   function mark(terms){
@@ -430,7 +479,15 @@ dialog img{max-height:92vh;max-width:96vw;cursor:zoom-out;border:1px solid var(-
   const FALLBACK=[
     {id:'v1',title:'反烏龜說明',note:'',url:'https://youtube.com/shorts/T0ovq8NUO7U',order:1},
     {id:'v2',title:'非定高｜一定要 0 位才能起槳',note:'',url:'https://youtube.com/shorts/Rmm-tdEUA5I',order:2},
-    {id:'v3',title:'定高｜連線要推到中間，不能 0 位',note:'',url:'https://youtube.com/shorts/qqNAnIHccUY',order:3}];
+    {id:'v3',title:'定高｜連線要推到中間，不能 0 位',note:'',url:'https://youtube.com/shorts/qqNAnIHccUY',order:3},
+    {id:'v4',title:'基本操作與介紹',url:'https://youtu.be/ll0ntpvUPG4',order:4,
+     note:'開機、開槳、速度檔、反烏龜、撞擊後恢復、換隊伍燈。\n\n① 開機：按 S3 機頭的開機鍵。前面是環燈，後面是尾燈。\n② 定高開槳：機身裡面的燈恆亮，按一下開槳鍵，槳就會轉。\n③ 無定高開槳：裡面的燈會閃。新版 S3 不能直接開槳，要先把油門（左搖桿）拉到底，再按開槳鍵，S3 會慢慢升起來。降回地面後再按一次就關槳。\n④ 速度檔：右邊撥桿，嗶一聲、兩聲、三聲＝一、二、三檔。\n⑤ 側躺或倒著也能按開槳，有時推一下就翻正了。\n⑥ 反烏龜：一定要看到燈圈跑馬燈繞完一整圈才用。按另一側肩鍵（烏龜翻鍵）兩下，4 顆馬達兩顆兩顆輪流轉，讓 S3 翻出來。\n⑦ 撞擊後外圈和裡面的燈一起快閃：油門拉到底，等裡面的燈恢復、外圈不再快閃，再按開槳。\n⑧ 換燈：燈光鍵換尾燈顏色；要換前面環燈的紅隊／藍隊，先把油門拉到底，再按燈光鍵。'},
+    {id:'v5',title:'遙控器重新配對',url:'https://youtu.be/kXf7zbRvbZY',order:5,
+     note:'S3 先進入快閃，遙控器再照順序按、放。\n\n① S3 開機，平放在桌上保持靜止。\n② 快速連按 S3 前端的開機鍵，燈號全部快速閃爍。\n③ 遙控器先按住底部的圓鍵（對碼鍵 8）不放。\n④ 再按住遙控器開機鍵。\n⑤ 先放開開機鍵。\n⑥ 再放開圓鍵，聽到「嗶嗶」就配對好了，可以開槳測試。'},
+    {id:'v6',title:'XT30 電池安裝小技巧',url:'https://youtu.be/g0gidknR2DA',order:6,
+     note:'裝電池時把白色平衡頭的線纏好，免得打到槳。\n\n① S3 用 XT30 接頭供電；白色平衡頭是給只能用平衡頭供電的其他球機用的。\n② 平衡頭的線比較長，留著可能飛上去打到槳葉。\n③ 把線纏一下、穿過機架固定，飛行或撞擊時線頭就不會跑出來。\n不只 S3，裝這種電池都適用。'},
+    {id:'v7',title:'XT30 接頭調整小技巧',url:'https://youtu.be/JTXZSR-NSQk',order:7,
+     note:'插頭太緊或太鬆，用尖頭鑷子調整銅柱。\n\n① 兩邊接頭有公差，鬆緊不一定剛好。準備一支鑷子，前端越尖越好。\n② 太緊：用鑷子把公頭銅柱稍微夾緊。\n③ 太鬆：用鑷子尖端往銅柱中間的開縫戳一下，撐開一點。\n④ 每調一次就插拔測試；插拔時捏住接頭，不要拉線。\n所有 XT30 接頭都能用這招。'}];
   const list=document.getElementById('vids'),tools=document.getElementById('vtools'),msg=document.getElementById('vmsg');
   let videos=FALLBACK.slice(),canWrite=false,col=null,editing=null;
   const safe=u=>{try{const x=new URL(u);return /^https?:$/.test(x.protocol)?x.href:''}catch(e){return ''}};
@@ -443,6 +500,8 @@ dialog img{max-height:92vh;max-width:96vw;cursor:zoom-out;border:1px solid var(-
     if(/中間/.test(t)) inner=gimbal(48,'<path d="M48 24 v12 m-4 -4 l4 4 4 -4 M48 72 v-12 m-4 4 l4 -4 4 4" stroke="#D6434F" stroke-width="2.2" fill="none"/>')+'<text x="76" y="52" font-size="11" font-weight="700" fill="#D6434F">中</text>';
     else if(/0\s*位|非定高|起槳/.test(t)) inner=gimbal(66,'<path d="M48 30 v22 m-5 -5 l5 5 5 -5" stroke="#D6434F" stroke-width="2.2" fill="none"/>')+'<text x="74" y="72" font-size="13" font-weight="700" fill="#D6434F">0</text>';
     else if(/烏龜|翻/.test(t)) inner=`<g transform="rotate(180 48 50)">${ring(22,48,50,k=>k<4)}</g><path d="M20 30 A32 32 0 0 1 72 22" stroke="#D6434F" stroke-width="2.4" fill="none"/><path d="M66 16 l7 6 -8 4" stroke="#D6434F" stroke-width="2.4" fill="none"/><text x="48" y="54" text-anchor="middle" font-size="12" font-weight="700" fill="#262626">翻</text>`;
+    else if(/XT30|電池/.test(t)) inner='<rect x="18" y="34" width="46" height="28" rx="3" fill="#fff" stroke="#262626" stroke-width="1.6"/><rect x="64" y="40" width="8" height="16" fill="#E8C547" stroke="#262626" stroke-width="1.4"/><line x1="72" y1="44" x2="80" y2="44" stroke="#D6434F" stroke-width="2.4"/><line x1="72" y1="52" x2="80" y2="52" stroke="#D6434F" stroke-width="2.4"/><text x="41" y="53" text-anchor="middle" font-size="11" font-weight="700" fill="#262626">XT30</text>';
+    else if(/配對|對碼/.test(t)) inner='<path d="M22 40 q0-10 12-10 h28 q12 0 12 10 l4 20 q2 10-8 10 q-6 0-10-8 h-24 q-4 8-10 8 q-10 0-8-10z" fill="#fff" stroke="#262626" stroke-width="1.6"/><circle cx="36" cy="46" r="5" fill="#262626"/><circle cx="62" cy="50" r="3.4" fill="#D6434F"/><path d="M70 22 q8 6 0 12 M76 18 q14 10 0 20" stroke="#D6434F" stroke-width="2" fill="none"/>';
     else inner=ring(24,48,48,k=>k%4===0)+'<path d="M43 39 l12 9 -12 9z" fill="#D6434F"/>';
     return `<svg viewBox="0 0 96 96" width="96" height="96" aria-hidden="true"><rect width="96" height="96" fill="#F4F4F2"/>${inner}</svg>`;
   }
@@ -489,7 +548,7 @@ dialog img{max-height:92vh;max-width:96vw;cursor:zoom-out;border:1px solid var(-
         const fill=()=>{if(ph.firstChild)return;
           if(id&&embedOK){const f=el('iframe',{src:'https://www.youtube-nocookie.com/embed/'+id+'?rel=0&playsinline=1&autoplay=1',title:v.title||'影片',allowFullscreen:true});
             f.setAttribute('allow','autoplay; accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen');f.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
-            const w=el('div',{className:'yt'});w.append(f);ph.append(w)}
+            const w=el('div',{className:/shorts\//.test(href)?'yt':'yt wide'});w.append(f);ph.append(w)}
           else{ph.append(el('a',{className:'golink',href:href||'#',target:'_blank',rel:'noopener',textContent:'▶ 到 YouTube 播放這支影片'}))}};
         d.addEventListener('toggle',()=>{if(d.open){openSet.add(v.id);fill()}else{openSet.delete(v.id);ph.textContent=''}});
         if(d.open)fill();
